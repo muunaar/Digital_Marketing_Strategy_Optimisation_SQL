@@ -1,2 +1,6 @@
 # Digital_Marketing_Strategy_Optimisation_SQL
- Digital Marketing Optimization (SQL Project)
+
+## Google Merch Store Analysis
+- Built an SQL pipeline to explore product performance.
+- Cleaned sessions, orders, and traffic sources.
+- Identified top revenue pages.
