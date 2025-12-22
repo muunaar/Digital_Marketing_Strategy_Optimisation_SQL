@@ -1,0 +1,1 @@
+CREATE DATABASE `gms_project`;

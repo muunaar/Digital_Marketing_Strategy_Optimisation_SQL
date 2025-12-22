@@ -1,6 +1,1 @@
-# Digital_Marketing_Strategy_Optimisation_SQL
-
-## Google Merch Store Analysis
-- Built an SQL pipeline to explore product performance.
-- Cleaned sessions, orders, and traffic sources.
-- Identified top revenue pages.
+# Google Merchandise Store AnalysisThis repository contains SQL scripts analyzing the Google Merchandise Store dataset (US users, Oct–Dec 2016).The analysis focuses on user engagement, traffic, retention, and monetization.## Project OverviewThe goal was to identify trends in web traffic, user behavior, device usage, and channel performance to deriveactionable marketing insights.## Folder Structure- `data_prep/` - Scripts for data cleaning, merging, and creating unique session IDs.- `analysis/` - Scripts for analyzing traffic, engagement, retention, and revenue.## Insights & RecommendationsFull insights, visualizations, and business recommendations are documented in Notion: [[Link to Notion Page]](https://www.notion.so/Google-Merchandise-Store-Marketing-Strategy-Optimization-SQL-project-2ce82ab2cc7c8038831dcf48ffb49df3?source=copy_link)
